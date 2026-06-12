@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+  background: #white;
+}
+
+/* 1. Primary Button */
+.btn-primary {
+  background: blue;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  background: blueviolet;
+}
+
+/* 2. Outline Button */
+.btn-outline {
+  background: transparent;
+  color: #28a745;
+  padding: 12px 20px;
+  border: 2px solid green;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn-outline:hover {
+  background: green;
+  color: white;
+}
+
+/* 3. Rounded Button */
+.btn-rounded {
+  background: #fpink;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+}
+.btn-rounded:hover {
+  opacity: 0.8;
+}
+
+/* 4. Gradient Button */
+.btn-gradient {
+  background: linear-gradient(45deg, violet, blue);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn-gradient:hover {
+  filter: brightness(1.1);
+}
+
+/* 5. Shadow Button */
+.btn-shadow {
+  background: whitesmoke;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+.btn-shadow:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+}
+
+/* 6. Disabled Button */
+.btn-disabled {
+  background: red;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+button {
+  margin: 10px;
+}
+</style>
+</head>
+<body>
+
+<button class="btn-primary">Primary</button>
+<button class="btn-outline">Outline</button>
+<button class="btn-rounded">Rounded</button>
+<button class="btn-gradient">Gradient</button>
+<button class="btn-shadow">Shadow</button>
+<button class="btn-disabled" disabled>Disabled</button>
+
+</body>
+</html>
